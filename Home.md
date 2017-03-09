@@ -27,7 +27,7 @@ ThulacModel thulac = new ThulacModel("cws_model.bin", "cws_dat.bin", "cws_label.
 thulac.serialize("seg_only.bin");
 
 ThulacModel thulac = new ThulacModel("model_c_model.bin", "model_c_dat.bin", "model_c_label.txt");
-thulac.serialize("seg_only.bin");
+thulac.serialize("seg_pos.bin");
 ```
 
 
