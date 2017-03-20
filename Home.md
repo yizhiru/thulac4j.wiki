@@ -44,3 +44,9 @@ Simplifier simplifier = new Simplifier();
 String s = simplifier.t2s("世界商機大發現");
 ```
 
+停用词过滤：
+
+```java
+StopFilter stopFilter = new StopFilter();
+stopFilter.filter(segmented);
+```
