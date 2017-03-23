@@ -37,6 +37,14 @@ thulac.serialize("seg_pos.bin");
 seg.setUserWordsPath("<user-words-path>");
 ```
 
+自定义词典中的词为行分隔，格式如下：
+
+```
+中国人
+thulac4j
+中文分词
+```
+
 支持繁体转简体：
 
 ```java
