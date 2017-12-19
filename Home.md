@@ -20,7 +20,7 @@ System.out.println(pos.segment(sentence));
 // [滔滔/a, 的/u, 流水/n, ，/w, 向着/p, 波士顿湾/ns, 无声/v, 逝去/v]
 ```
 
-SegOnly分词速度更快，但是准确率较SegPos模式要低；而SegPos具有更高的准确率，内存占用更多、分词速度较慢（请参看性能测试）。此外分词需要下载训练模型数据，下载地址见<http://thulac.thunlp.org>
+SegOnly分词速度更快，但是准确率较SegPos模式要低；而SegPos具有更高的准确率，内存占用更多、分词速度较慢（请参看[性能测试](https://github.com/yizhiru/thulac4j/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95)）。此外分词需要下载训练模型数据，下载地址见<http://thulac.thunlp.org>
 
 
 
