@@ -1,7 +1,6 @@
 
-# Getting Started
 
-thulac4j 最新版本为1.3.0，支持两种分词模式：
+thulac4j 支持两种分词模式：
 
 1. SegOnly模式，只分词没有词性标注；
 2. SegPos模式，分词兼有词性标注。
@@ -20,8 +19,15 @@ System.out.println(pos.segment(sentence));
 // [滔滔/a, 的/u, 流水/n, ，/w, 向着/p, 波士顿湾/ns, 无声/v, 逝去/v]
 ```
 
-SegOnly分词速度更快，但是准确率较SegPos模式要低；而SegPos具有更高的准确率，内存占用更多、分词速度较慢（请参看[性能测试](https://github.com/yizhiru/thulac4j/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95)）。分词需要下载训练模型数据，下载地址见<http://thulac.thunlp.org>
+SegOnly分词速度更快，但是准确率较SegPos模式要低；而SegPos具有更高的准确率，内存占用更多、分词速度较慢（请参看wiki中效果测评与性能测试）。分词需要下载训练模型数据，下载地址见<http://thulac.thunlp.org>
 
+默认情况下，分词器是关闭书名号内黏词，如需开启则
+
+```java
+segmenter.enableTitleWord();
+```
+
+开启后，书名后8个字符以内的字均会被黏结成一个词。
 
 thulac4j还支持自定义词典：
 
