@@ -10,7 +10,7 @@ thulac4j是[THULAC](http://thulac.thunlp.org/)的高效Java 8实现，具有分�
 
 ### 测评
 
-* [效果测试](https://github.com/yizhiru/thulac4j/wiki/%E6%95%88%E6%9E%9C%E6%B5%8B%E8%AF%95)
-* [性能测试](https://github.com/yizhiru/thulac4j/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95)
+* [准确率召回率测试比较](https://github.com/yizhiru/thulac4j/wiki/%E5%87%86%E7%A1%AE%E7%8E%87%E5%8F%AC%E5%9B%9E%E7%8E%87%E6%B5%8B%E8%AF%95%E6%AF%94%E8%BE%83)
+* [性能测试比较](https://github.com/yizhiru/thulac4j/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%AF%94%E8%BE%83)
 
 
